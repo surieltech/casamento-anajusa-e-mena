@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ana Júlia & Luis Mena — 23.01.2027</title>
+    <meta name="description" content="Site do casamento de Ana Júlia e Luis Mena — 23 de janeiro de 2027." />
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="src/styles/style.css"/>
+</head>
+
+<body>
+    <header>
+        <nav class="nav" aria-label="Navegação principal">
+            <a href="#inicio" class="nav__logo">A &amp; L</a>
+            <ul class="nav__list">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#historia">Nossa História</a></li>
+                <li><a href="#evento">O Evento</a></li>
+                <li><a href="#local">Local</a></li>
+                <li><a href="#presentes">Presentes</a></li>
+            </ul>
+        </nav>        
+    </header>
+
+    <!-- ===== CAPA ===== -->
+    <section id="inicio" class="hero">
+        <div class="hero__content">
+            <p class="hero__eyebrow">Vamos nos casar!!</p>
+            <h1 class="hero__names">Ana Júlia <span>&amp;</span> Luis Mena</h1>
+            <p class="hero__date"><i class="fa-solid fa-calendar-days"></i> 23 de janeiro de 2027 · 20h</p>
+
+            <!-- Contagem regressiva -->
+            <div class="countdown" id="countdown" aria-live="polite">
+                <div class="countdown__item">
+                    <span class="countdown__number" id="days">--</span>
+                    <span class="countdown__label">dias</span>
+                </div>
+                <div class="countdown__item">
+                    <span class="countdown__number" id="hours">--</span>
+                    <span class="countdown__label">horas</span>
+                </div>
+                <div class="countdown__item">
+                    <span class="countdown__number" id="minutes">--</span>
+                    <span class="countdown__label">min</span>
+                </div>
+                <div class="countdown__item">
+                    <span class="countdown__number" id="seconds">--</span>
+                    <span class="countdown__label">seg</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NOSSA HISTÓRIA ===== -->
+    <section id="historia" class="section">
+        <div class="container">
+            <h2 class="section__title">Nossa História</h2>
+            <p class="section__subtitle">Um pouco de nós para vocês</p>
+
+            <div class="story">
+                <article class="story__item">
+                    <h3><i class="fa-solid fa-heart"></i> O começo</h3>
+                    <p>Ele me mandou mensagem no instagram (falta inserir a história)</p>
+                </article>
+                <article class="story__item">
+                    <h3><i class="fa-solid fa-ring"></i> O pedido</h3>
+                    <p>Me pediu na cachoeira (falta inserir a história)</p>
+                </article>
+                <article class="story__item">
+                    <h3><i class="fa-solid fa-champagne-glasses"></i> O grande dia</h3>
+                    <p>E agora, o sim! 23 de janeiro de 2027: A grande celebração de nossa união.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== O EVENTO ===== -->
+    <section id="evento" class="section section--alt">
+        <div class="container">
+            <h2 class="section__title">O Evento</h2>
+            <p class="section__subtitle">Cerimônia e festa</p>
+
+            <div class="event-grid">
+                <div class="event-card">
+                    <h3><i class="fa-solid fa-church"></i> Cerimônia</h3>
+                    <p><strong>Data:</strong> 23 de janeiro de 2027</p>
+                    <p><strong>Horário:</strong> 20h</p>
+                    <p><strong>Local:</strong> Igreja Nossa Senhora das Graças</p>
+                </div>
+                <div class="event-card">
+                    <h3><i class="fa-solid fa-champagne-glasses"></i> Festa</h3>
+                    <p><strong>Início:</strong> após a cerimônia</p>
+                    <p><strong>Local:</strong> Maison Myrla</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LOCAL / MAPA ===== -->
+    <section id="local" class="section">
+        <div class="container">
+            <h2 class="section__title">Como Chegar</h2>
+            <p class="section__subtitle">Localização do evento</p>
+
+            <div class="local__grid">
+                <!-- Mapa da Cerimônia -->
+                <div class="local__card">
+                    <h3><i class="fa-solid fa-church"></i> Cerimônia</h3>
+                    <p class="local__address">
+                        Paróquia Nossa Senhora das Graças
+                    </p>
+                    <div class="local__map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3983.9387912778143!2d-60.021568300000006!3d-3.1108974!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x926c055740405509%3A0xf5e4d206725c8501!2sPar%C3%B3quia%20Nossa%20Senhora%20das%20Gra%C3%A7as!5e0!3m2!1spt-BR!2sbr!4v1797701549272!5m2!1spt-BR!2sbr" 
+                        width="600" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Mapa da Festa -->
+                <div class="local__card">
+                    <h3><i class="fa-solid fa-champagne-glasses"></i> Festa</h3>
+                    <p class="local__address">
+                        Maison Myrla — R. Barão de Indaiá, 1434 - Flores, Manaus - AM, 69058-448
+                    </p>
+                    <div class="local__map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3984.145205040112!2d-60.0118165!3d-3.0557889!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x926c1a6e5ffaaaab%3A0x2bb878157bda6ed1!2sMaison%20Myrla%20Eventos!5e0!3m2!1spt-BR!2sbr!4v1797701353507!5m2!1spt-BR!2sbr"
+                        width="600"
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LISTA DE PRESENTES ===== -->
+    <section id="presentes" class="section section--alt">
+        <div class="container">
+            <h2 class="section__title">Lista de Presentes</h2>
+            <p class="section__subtitle">Sua presença em nossas vidas e nesse momento tão especial já é nosso maior presente!! Mas se quiser nos mimar...</p>
+
+            <div class="gifts">
+                <article class="gift-card">
+                    <h3><i class="fa-solid fa-gift"></i> Pix</h3>
+                    <p class="gift-card__key" id="pixKey">92992432746</p>
+                    <button type="button" class="btn btn--pix" id="copyPixBtn">
+                        <i class="fa-regular fa-copy"></i> Copiar chave Pix
+                    </button>
+                    <p class="gift-card__feedback" id="pixFeedback" aria-live="polite"></p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== RODAPÉ ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <p class="footer__names">Ana Júlia &amp; Luis Mena</p>
+            <p class="footer__date">23 de janeiro de 2027</p>
+            <p class="footer__love">Feito com muito amor e carinho para celebrar nosso amor</p>
+        </div>
+    </footer>
+    
+    <script src="src/script.js"></script>
+</body>
+</html>
